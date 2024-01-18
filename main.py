@@ -67,6 +67,8 @@ pt.fillna(0, inplace=True)
 
 from sklearn.metrics.pairwise import cosine_similarity
 
+import utils.transport
+import utils.session
 similarity_scores = cosine_similarity(pt)
 print(similarity_scores[0].shape)
 
